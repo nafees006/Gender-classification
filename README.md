@@ -1,2 +1,2 @@
 # Gender-classification
-Gender classification by facial features with cleaned dataset and code
+Cleaned dataset file and code for Gender classification by facial features
